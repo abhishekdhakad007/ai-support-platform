@@ -1,0 +1,31 @@
+# =============================================================================
+# AI Support Platform — Python dependencies
+# Pinned to tested versions; review & upgrade deliberately.
+# =============================================================================
+
+# --- Web framework ---
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# --- Database ---
+SQLAlchemy==2.0.36
+alembic==1.14.0
+psycopg[binary]==3.2.3
+
+# --- Caching / queues ---
+redis==5.2.1
+
+# --- Vector store ---
+qdrant-client==1.13.0
+
+# --- Logging ---
+structlog==24.4.0
+
+# --- HTTP client (used by healthchecks and webhooks later) ---
+httpx==0.28.1
+
+# --- Dev / test ---
+pytest==8.3.4
+pytest-asyncio==0.25.0
